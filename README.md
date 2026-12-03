@@ -1,13 +1,15 @@
 # Obydullah Magazine Core
 
 [![Download from WordPress.org](https://img.shields.io/badge/Download-WordPress.org-%230645ad?logo=wordpress&logoColor=white)](https://wordpress.org/plugins/obydullah-magazine-core/)
-
 ![PHP](https://img.shields.io/badge/PHP-8.5-777BB4?logo=php&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-7.2-21759B?logo=wordpress&logoColor=white)
 ![License](https://img.shields.io/badge/License-GPLv2-orange)
 ![Version](https://img.shields.io/badge/Version-1.0.0-informational)
 
 Core functionality plugin for the Chronicle Magazine WordPress theme. Decouples custom post types, meta boxes, and database tables from the theme so data persists through theme switches.
+
+- **Version:** 1.0.0
+- **Requires:** WordPress 6.5+, PHP 8.0+
 
 ## Description
 
